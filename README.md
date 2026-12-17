@@ -12,19 +12,19 @@ This is an end-to-end Data Analysis project of Healthcare Data, using Python. It
 The analysis aims at determining relationship between factors related to demographic and healthcare factors and Healthcare Utilization. Thus helping understand how age, gender, income, illness, condition of health, conditions such as chronic disease affect the count of Healthcare visits.
 
 Dataset Fields Given are few of the important fields of the Dataset on Healthcare that will be used in this analysis:
-S. No Unique serial number of the records.
-Visits Number of doctor or hospital visits by a person.
-Gender of a person
-Age of a person.
-Income of a person.
-Illness number of the conditions or level of illness of a person.
-Reduced days for which a person had been subjected to reduced activity due to Illness condition.
-Health of a person.
-Private indicator whether a person has private health insurance or not
-Free poor Indicator whether a person is qualified to have the free service for his/her to get healthcare.
-Free repat Indicator whether a person is qualified to have the free service for their old age/pensioner.
-Nchronic Number of chronic diseases the person have had.
-Lchronic Indicator of having serious, non-transient illnesses or diseases.
+1) S.No Unique serial number of the records.
+2) Visits Number of doctor or hospital visits by a person.
+3) Gender of a person
+4) Age of a person.
+5) Income of a person.
+6) Illness number of the conditions or level of illness of a person.
+7) Reduced days for which a person had been subjected to reduced activity due to Illness condition.
+8) Health of a person.
+9) Private indicator whether a person has private health insurance or not
+10) Free poor Indicator whether a person is qualified to have the free service for his/her to get healthcare.
+11) Free repat Indicator whether a person is qualified to have the free service for their old age/pensioner.
+12) Nchronic Number of chronic diseases the person have had.
+13) Lchronic Indicator of having serious, non-transient illnesses or diseases.
 
 
 # Project Objectives
