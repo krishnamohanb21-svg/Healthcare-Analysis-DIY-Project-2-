@@ -67,13 +67,13 @@ Students and Public organizations. Dataset is taken to illustrate and take an ac
 
 # Technologies Used In this Project 
 
-Hardware Requirements
+# Hardware Requirements
 The hardware requirements for performing the Healthcare Analysis are:
 RAM – 8.00 GB
 Operating System – Windows 11 
 Processor – Intel(R) Core(TM) i3-1115g4
 Processor speed – 3.00 GHz
-Software Requirements
+# Software Requirements
 The software requirements for performing the Healthcare Analysis are:
 Programming Language – Python 
 Development Environment / IDE – Jupyter Notebook 
